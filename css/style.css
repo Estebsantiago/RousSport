@@ -1,0 +1,139 @@
+/* Estilos Generales */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #ffafbd, #ffc3a0);
+    color: #4A4A4A;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #0d0d0e;
+}
+
+/* Carrusel de Imágenes */
+.carousel-container {
+    position: relative;
+    width: 100%;
+    max-width: 1000px; /* Ajuste del tamaño máximo */
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Sombra suave */
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 0.4s ease-in-out; /* Transición suave */
+}
+
+.carousel-image {
+    width: 100%; /* Asegura que las imágenes ocupen el 100% del contenedor */
+    height: 100%;
+    object-fit: cover; /* Ajusta la imagen para cubrir el contenedor */
+    border-radius: 15px; /* Bordes redondeados */
+    transition: transform 0.5s ease; /* Transición para los cambios al pasar el puntero */
+}
+
+/* Efecto al pasar el puntero */
+.carousel-container:hover .carousel-images {
+    transform: translateX(-100%); /* Mueve las imágenes cuando se pasa el puntero */
+}
+
+.carousel-container:hover .carousel-images .carousel-image {
+    opacity: 0.9; /* Baja la opacidad de las imágenes cuando pasa el puntero */
+}
+
+/* Agregar botones de navegación (opcional) */
+.carousel-prev, .carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 2rem;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+}
+
+.carousel-prev {
+    left: 10px;
+}
+
+.carousel-next {
+    right: 10px;
+}
+
+/* Evitar que las imágenes se deformen */
+.carousel-image {
+    width: 100%;
+    height: 300px; /* Establecer una altura fija para todas las imágenes */
+    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+}
+
+/* Tarjetas de Producto */
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-top {
+    object-fit: cover;
+    height: 300px;
+}
+
+.btn-primary {
+    background-color: #E5989B;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #B5838D;
+}
+/* Botones de selección de talla */
+.btn-outline-primary {
+    border-color: #A8DADC;
+    color: #457B9D; /* Azul oscuro pastel */
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+    border-radius: 100%;
+}
+
+.btn-outline-primary:hover {
+    background-color: #A8DADC;
+    color: white;
+}   
+
+/* Sección de Ofertas */
+.btn-danger {
+    background-color: #0c0c0c;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #B5838D;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #6D6875;
+    color: #FAF3E0;
+}
+
+form .btn-light {
+    background-color: #FFB4A2;
+}
+
+form .btn-light:hover {
+    background-color: #E5989B;
+}

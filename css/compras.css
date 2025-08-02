@@ -1,0 +1,100 @@
+/* Fondo con degradado pastel */
+body {
+    background: linear-gradient(to right, #ffafbd, #ffc3a0); /* Rosado pastel a durazno */
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Contenedor principal */
+.container {
+    background: rgba(255, 255, 255, 0.9); /* Blanco translúcido */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos */
+h2, h3 {
+    color: #e44d88; /* Rosado oscuro pastel */
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Tabla de productos */
+.table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #e44d88; /* Color principal */
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.table td {
+    text-align: center;
+    padding: 10px;
+}
+
+/* Botones */
+button, .btn {
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Botón de vaciar carrito */
+.btn-danger {
+    background-color: #ff6b6b;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #e55050;
+}
+
+/* Botón de pagar */
+.btn-success {
+    background-color: #2ecc71;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #27ae60;
+}
+
+/* Botones de cantidad */
+.btn-sm {
+    font-size: 14px;
+    padding: 5px 10px;
+    margin: 0 5px;
+}
+
+/* Efecto hover en los botones de cantidad */
+.btn-success:hover, .btn-warning:hover, .btn-danger:hover {
+    transform: scale(1.1);
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.8);
+    border-bottom: 2px solid #ddd;
+}
+
+.navbar-brand {
+    color: #e44d88;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #c03966;
+}
+ 
